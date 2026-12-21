@@ -884,100 +884,6 @@
   {
     "title": " Rise & Read",
     "location": "Hoboken Public Library",
-    "description": "Tuesday, December 15 2026 10:30am - 11:30am \n Join us at our Grand St. Branch for a story time and craft!",
-    "link": "https://hobokenlibrary.libnet.info/event/17745415",
-    "date": "2026-12-15",
-    "day_of_week": "Tuesday",
-    "start_time": "10:30:00",
-    "formatted_time": "10:30 AM",
-    "datetime": "Tue, 15 Dec 2026 10:30:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "Join us at our Grand St. Branch for a story time and craft!"
-  },
-  {
-    "title": "Toddler Story Time",
-    "location": "Hoboken Public Library",
-    "description": "Wednesday, December 16 2026 10:30am - 11:00am \n Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
-    "link": "https://hobokenlibrary.libnet.info/event/17979585",
-    "date": "2026-12-16",
-    "day_of_week": "Wednesday",
-    "start_time": "10:30:00",
-    "formatted_time": "10:30 AM",
-    "datetime": "Wed, 16 Dec 2026 10:30:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
-    "audience": "Ages 1-3"
-  },
-  {
-    "title": "Baby Story Time ",
-    "location": "Hoboken Public Library",
-    "description": "Wednesday, December 16 2026 11:45am - 12:15pm \n Join us for board books, finger play rhymes, and lapsit songs!",
-    "link": "https://hobokenlibrary.libnet.info/event/17716174",
-    "date": "2026-12-16",
-    "day_of_week": "Wednesday",
-    "start_time": "11:45:00",
-    "formatted_time": "11:45 AM",
-    "datetime": "Wed, 16 Dec 2026 11:45:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "Join us for board books, finger play rhymes, and lapsit songs!",
-    "audience": "Ages 0-18 months"
-  },
-  {
-    "title": "Afternoon Story Time",
-    "location": "Hoboken Public Library",
-    "description": "Wednesday, December 16 2026 1:15pm - 1:45pm \n This story time will feature books made for babies, nursery rhymes, finger plays, and music.",
-    "link": "https://hobokenlibrary.libnet.info/event/17743565",
-    "date": "2026-12-16",
-    "day_of_week": "Wednesday",
-    "start_time": "13:15:00",
-    "formatted_time": "01:15 PM",
-    "datetime": "Wed, 16 Dec 2026 13:15:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "This story time will feature books made for babies, nursery rhymes, finger plays, and music."
-  },
-  {
-    "title": "Baby Music Class",
-    "location": "Hoboken Public Library",
-    "description": "Thursday, December 17 2026 12:00pm - 12:30pm \n Join us for music and dancing!",
-    "link": "https://hobokenlibrary.libnet.info/event/18071714",
-    "date": "2026-12-17",
-    "day_of_week": "Thursday",
-    "start_time": "12:00:00",
-    "formatted_time": "12:00 PM",
-    "datetime": "Thu, 17 Dec 2026 12:00:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "Join us for music and dancing!",
-    "audience": "Ages 0-18 months"
-  },
-  {
-    "title": "After School Story Time",
-    "location": "Hoboken Public Library",
-    "description": "Thursday, December 17 2026 3:30pm - 4:00pm \n Join us in the afternoon for some books, music, and movement!",
-    "link": "https://hobokenlibrary.libnet.info/event/17979641",
-    "date": "2026-12-17",
-    "day_of_week": "Thursday",
-    "start_time": "15:30:00",
-    "formatted_time": "03:30 PM",
-    "datetime": "Thu, 17 Dec 2026 15:30:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "Join us in the afternoon for some books, music, and movement!"
-  },
-  {
-    "title": "Yoga Story Time ",
-    "location": "Hoboken Public Library",
-    "description": "Friday, December 18 2026 11:45am - 12:15pm \n Get moving with our favorite yoga teacher, Ms. Carolyn!",
-    "link": "https://hobokenlibrary.libnet.info/event/17809191",
-    "date": "2026-12-18",
-    "day_of_week": "Friday",
-    "start_time": "11:45:00",
-    "formatted_time": "11:45 AM",
-    "datetime": "Fri, 18 Dec 2026 11:45:00 +0000",
-    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
-    "full_description": "Get moving with our favorite yoga teacher, Ms. Carolyn!"
-  },
-  {
-    "title": " Rise & Read",
-    "location": "Hoboken Public Library",
     "description": "Tuesday, December 22 2026 10:30am - 11:30am \n Join us at our Grand St. Branch for a story time and craft!",
     "link": "https://hobokenlibrary.libnet.info/event/17745416",
     "date": "2026-12-22",
@@ -1044,6 +950,33 @@
     "audience": "Ages 0-18 months"
   },
   {
+    "title": " Rise & Read",
+    "location": "Hoboken Public Library",
+    "description": "Tuesday, January 05 2027 10:30am - 11:30am \n Join us at our Grand St. Branch for a story time and craft!",
+    "link": "https://hobokenlibrary.libnet.info/event/18236966",
+    "date": "2027-01-05",
+    "day_of_week": "Tuesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Tue, 05 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us at our Grand St. Branch for a story time and craft!"
+  },
+  {
+    "title": "Toddler Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Wednesday, January 06 2027 10:30am - 11:00am \n Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "link": "https://hobokenlibrary.libnet.info/event/18237021",
+    "date": "2027-01-06",
+    "day_of_week": "Wednesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Wed, 06 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "audience": "Ages 1-3"
+  },
+  {
     "title": "Baby Story Time",
     "location": "Hoboken Public Library",
     "description": "Wednesday, January 06 2027 11:45am - 12:15pm \n Join us for board books, finger play rhymes, and lapsit songs!",
@@ -1071,6 +1004,19 @@
     "full_description": "This story time will feature books made for babies, nursery rhymes, finger plays, and music."
   },
   {
+    "title": "After School Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Thursday, January 07 2027 3:30pm - 4:00pm \n Join us in the afternoon for some books, music, and movement!",
+    "link": "https://hobokenlibrary.libnet.info/event/18237108",
+    "date": "2027-01-07",
+    "day_of_week": "Thursday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "datetime": "Thu, 07 Jan 2027 15:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us in the afternoon for some books, music, and movement!"
+  },
+  {
     "title": "Yoga Story Time",
     "location": "Hoboken Public Library",
     "description": "Friday, January 08 2027 11:45am - 12:15pm \n Get moving with our favorite yoga teacher, Ms. Carolyn!",
@@ -1082,6 +1028,32 @@
     "datetime": "Fri, 08 Jan 2027 11:45:00 +0000",
     "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
     "full_description": "Get moving with our favorite yoga teacher, Ms. Carolyn!"
+  },
+  {
+    "title": "Story Time with Jack and Bill",
+    "location": "Hoboken Public Library",
+    "description": "Saturday, January 09 2027 11:00am - 12:00pm \n Join us for a fun Saturday morning story time and craft at the Grand Street Branch!",
+    "link": "https://hobokenlibrary.libnet.info/event/18237148",
+    "date": "2027-01-09",
+    "day_of_week": "Saturday",
+    "start_time": "11:00:00",
+    "formatted_time": "11:00 AM",
+    "datetime": "Sat, 09 Jan 2027 11:00:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us for a fun Saturday morning story time and craft at the Grand Street Branch!"
+  },
+  {
+    "title": "Family FUNday: Sip & Paint",
+    "location": "Hoboken Public Library",
+    "description": "Saturday, January 09 2027 2:00pm - 4:00pm \n Join us for a Sip & Paint program designed for kids of all ages and their parents or grandparents!",
+    "link": "https://hobokenlibrary.libnet.info/event/18218689",
+    "date": "2027-01-09",
+    "day_of_week": "Saturday",
+    "start_time": "14:00:00",
+    "formatted_time": "02:00 PM",
+    "datetime": "Sat, 09 Jan 2027 14:00:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us for a Sip & Paint program designed for kids of all ages and their parents or grandparents!"
   },
   {
     "title": "Baby Story Time",
@@ -1096,6 +1068,33 @@
     "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
     "full_description": "Join us for board books, finger play rhymes, and lapsit songs!",
     "audience": "Ages 0-18 months"
+  },
+  {
+    "title": " Rise & Read",
+    "location": "Hoboken Public Library",
+    "description": "Tuesday, January 12 2027 10:30am - 11:30am \n Join us at our Grand St. Branch for a story time and craft!",
+    "link": "https://hobokenlibrary.libnet.info/event/18236967",
+    "date": "2027-01-12",
+    "day_of_week": "Tuesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Tue, 12 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us at our Grand St. Branch for a story time and craft!"
+  },
+  {
+    "title": "Toddler Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Wednesday, January 13 2027 10:30am - 11:00am \n Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "link": "https://hobokenlibrary.libnet.info/event/18237022",
+    "date": "2027-01-13",
+    "day_of_week": "Wednesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Wed, 13 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "audience": "Ages 1-3"
   },
   {
     "title": "Baby Story Time",
@@ -1125,6 +1124,19 @@
     "full_description": "This story time will feature books made for babies, nursery rhymes, finger plays, and music."
   },
   {
+    "title": "After School Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Thursday, January 14 2027 3:30pm - 4:00pm \n Join us in the afternoon for some books, music, and movement!",
+    "link": "https://hobokenlibrary.libnet.info/event/18237109",
+    "date": "2027-01-14",
+    "day_of_week": "Thursday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "datetime": "Thu, 14 Jan 2027 15:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us in the afternoon for some books, music, and movement!"
+  },
+  {
     "title": "Yoga Story Time",
     "location": "Hoboken Public Library",
     "description": "Friday, January 15 2027 11:45am - 12:15pm \n Get moving with our favorite yoga teacher, Ms. Carolyn!",
@@ -1150,6 +1162,46 @@
     "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
     "full_description": "Join us for board books, finger play rhymes, and lapsit songs!",
     "audience": "Ages 0-18 months"
+  },
+  {
+    "title": " Rise & Read",
+    "location": "Hoboken Public Library",
+    "description": "Tuesday, January 19 2027 10:30am - 11:30am \n Join us at our Grand St. Branch for a story time and craft!",
+    "link": "https://hobokenlibrary.libnet.info/event/18236969",
+    "date": "2027-01-19",
+    "day_of_week": "Tuesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Tue, 19 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us at our Grand St. Branch for a story time and craft!"
+  },
+  {
+    "title": "Scary Movie Night - Little Shop of Horrors (1960)",
+    "location": "Hoboken Public Library",
+    "description": "Tuesday, January 19 2027 4:30pm - 6:00pm \n The original 1960 cult Horror comedy (shot on a budget of less than $35,000) that inspired the 1982 musical and 1986 film adaptation.",
+    "link": "https://hobokenlibrary.libnet.info/event/18244211",
+    "date": "2027-01-19",
+    "day_of_week": "Tuesday",
+    "start_time": "16:30:00",
+    "formatted_time": "04:30 PM",
+    "datetime": "Tue, 19 Jan 2027 16:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "The original 1960 cult Horror comedy (shot on a budget of less than $35,000) that inspired the 1982 musical and 1986 film adaptation."
+  },
+  {
+    "title": "Toddler Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Wednesday, January 20 2027 10:30am - 11:00am \n Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "link": "https://hobokenlibrary.libnet.info/event/18237023",
+    "date": "2027-01-20",
+    "day_of_week": "Wednesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Wed, 20 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "audience": "Ages 1-3"
   },
   {
     "title": "Baby Story Time",
@@ -1179,6 +1231,19 @@
     "full_description": "This story time will feature books made for babies, nursery rhymes, finger plays, and music."
   },
   {
+    "title": "After School Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Thursday, January 21 2027 3:30pm - 4:00pm \n Join us in the afternoon for some books, music, and movement!",
+    "link": "https://hobokenlibrary.libnet.info/event/18237110",
+    "date": "2027-01-21",
+    "day_of_week": "Thursday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "datetime": "Thu, 21 Jan 2027 15:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us in the afternoon for some books, music, and movement!"
+  },
+  {
     "title": "Yoga Story Time",
     "location": "Hoboken Public Library",
     "description": "Friday, January 22 2027 11:45am - 12:15pm \n Get moving with our favorite yoga teacher, Ms. Carolyn!",
@@ -1206,6 +1271,33 @@
     "audience": "Ages 0-18 months"
   },
   {
+    "title": " Rise & Read",
+    "location": "Hoboken Public Library",
+    "description": "Tuesday, January 26 2027 10:30am - 11:30am \n Join us at our Grand St. Branch for a story time and craft!",
+    "link": "https://hobokenlibrary.libnet.info/event/18236970",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Tue, 26 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us at our Grand St. Branch for a story time and craft!"
+  },
+  {
+    "title": "Toddler Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Wednesday, January 27 2027 10:30am - 11:00am \n Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "link": "https://hobokenlibrary.libnet.info/event/18237024",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "datetime": "Wed, 27 Jan 2027 10:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Toddler Story Time features longer picture books and more movement than our weekly Baby Story Times.",
+    "audience": "Ages 1-3"
+  },
+  {
     "title": "Baby Story Time",
     "location": "Hoboken Public Library",
     "description": "Wednesday, January 27 2027 11:45am - 12:15pm \n Join us for board books, finger play rhymes, and lapsit songs!",
@@ -1231,6 +1323,19 @@
     "datetime": "Wed, 27 Jan 2027 13:15:00 +0000",
     "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
     "full_description": "This story time will feature books made for babies, nursery rhymes, finger plays, and music."
+  },
+  {
+    "title": "After School Story Time",
+    "location": "Hoboken Public Library",
+    "description": "Thursday, January 28 2027 3:30pm - 4:00pm \n Join us in the afternoon for some books, music, and movement!",
+    "link": "https://hobokenlibrary.libnet.info/event/18237111",
+    "date": "2027-01-28",
+    "day_of_week": "Thursday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "datetime": "Thu, 28 Jan 2027 15:30:00 +0000",
+    "organizer": "noreply@mylocallibrary.info (Hoboken Library)",
+    "full_description": "Join us in the afternoon for some books, music, and movement!"
   },
   {
     "title": "Yoga Story Time",
