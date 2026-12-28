@@ -1,41 +1,5 @@
 [
   {
-    "title": "Santa Claus at Biblioteca Criolla",
-    "calendar_source": "Priscilla Gardner Main Library",
-    "calendar_id": 17419,
-    "description": "<strong>Date:</strong> Monday, December 21, 2026<br/> <strong>Time:</strong> 10:30am - 11:30am<br/>  <strong>Location:</strong>  PGML-Biblioteca Criolla<br/>  <p>Come meet Santa Cluas at Biblioteca Criolla. Bring your cameras and take pictures and gifts</p>\n\n<p>&nbsp;</p>\n\n<p><strong>Please Register and come on time</strong></p>\n\n<p>Ven a conocer a Pap&aacute; Noel en la Biblioteca Criolla. Trae tu c&aacute;mara para tomar fotos y regalos.</p>\n\n<p><br />\n<strong>Por favor, reg&iacute;strate y llega a tiempo.</strong></p>\n\n<p>&nbsp;</p>",
-    "link": "https://jclibrary.libcal.com/event/18082010",
-    "date": "2026-12-21",
-    "day_of_week": "Monday",
-    "start_time": "10:30:00",
-    "formatted_time": "10:30 AM",
-    "end_time": "11:30:00",
-    "location": "PGML-Biblioteca Criolla",
-    "audience": "Children (6-11)",
-    "categories": [
-      "Popular Events > Biblioteca Criolla Events",
-      "Popular Events > Children Events",
-      "Popular Events > Family Events"
-    ]
-  },
-  {
-    "title": "Playtime Friday",
-    "calendar_source": "Priscilla Gardner Main Library",
-    "calendar_id": 17419,
-    "description": "<strong>Date:</strong> Friday, January 1, 2027<br/> <strong>Time:</strong> 12:00pm - 4:00pm<br/> <strong>Presenter:</strong> Bonetti Children's Room Staff<br/> <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Stop by the Bonetti Children&#39;s Department for Friday fun! Color, play board games, create with building blocks, read a book, and enjoy some music!</p>",
-    "link": "https://jclibrary.libcal.com/event/18227216",
-    "date": "2027-01-01",
-    "day_of_week": "Friday",
-    "start_time": "12:00:00",
-    "formatted_time": "12:00 PM",
-    "end_time": "16:00:00",
-    "location": "PGML- Bonetti Room",
-    "audience": "Children (6-11)",
-    "categories": [
-      "Popular Events > Children Events"
-    ]
-  },
-  {
     "title": "Plastic Canvas w/ Ms. Julie",
     "calendar_source": "Priscilla Gardner Main Library",
     "calendar_id": 17419,
@@ -285,6 +249,23 @@
     ]
   },
   {
+    "title": "Bonetti Movie Night: Cloud 9",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Wednesday, January 20, 2027<br/> <strong>Time:</strong> 6:00pm - 8:00pm<br/>  <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Join us for a fun family-friendly movie and a light snack!</p>",
+    "link": "https://jclibrary.libcal.com/event/18303116",
+    "date": "2027-01-20",
+    "day_of_week": "Wednesday",
+    "start_time": "18:00:00",
+    "formatted_time": "06:00 PM",
+    "end_time": "20:00:00",
+    "location": "PGML- Bonetti Room",
+    "audience": "Children (6-11)",
+    "categories": [
+      "January"
+    ]
+  },
+  {
     "title": "Bonetti Storytime",
     "calendar_source": "Priscilla Gardner Main Library",
     "calendar_id": 17419,
@@ -338,21 +319,202 @@
     ]
   },
   {
-    "title": "Cookies with Santa",
-    "calendar_source": "Earl A. Morgan Branch (Greenville)",
-    "calendar_id": 17420,
-    "description": "<strong>Date:</strong> Wednesday, December 23, 2026<br/> <strong>Time:</strong> 3:00pm - 4:30pm<br/>  <strong>Location:</strong>  Earl A Morgan Auditorium<br/>  ",
-    "link": "https://jclibrary.libcal.com/event/18083676",
-    "date": "2026-12-23",
-    "day_of_week": "Wednesday",
-    "start_time": "15:00:00",
-    "formatted_time": "03:00 PM",
-    "end_time": "16:30:00",
-    "location": "Earl A Morgan Auditorium",
+    "title": "Playtime Friday",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Friday, January 22, 2027<br/> <strong>Time:</strong> 12:00pm - 4:00pm<br/> <strong>Presenter:</strong> Bonetti Children's Room Staff<br/> <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Stop by the Bonetti Children&#39;s Department for Friday fun! Color, play board games, create with building blocks, read a book, and enjoy some music!</p>",
+    "link": "https://jclibrary.libcal.com/event/18227219",
+    "date": "2027-01-22",
+    "day_of_week": "Friday",
+    "start_time": "12:00:00",
+    "formatted_time": "12:00 PM",
+    "end_time": "16:00:00",
+    "location": "PGML- Bonetti Room",
     "audience": "Children (6-11)",
     "categories": [
-      "December > Christmas",
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Fun Fridays in Criolla / Viernes Divertidos en la Criolla",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Friday, January 22, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  PGML-Biblioteca Criolla<br/>  <p>🎉 <strong>FUN FRIDAYS / VIERNES DIVERTIDOS</strong> 🎉<br />\n&nbsp; &nbsp; &nbsp; &nbsp; at Biblioteca Criolla / en la Biblioteca Criolla</p>\n\n<p>AFTER SCHOOL = FUN TIME! &nbsp;🎨🕹️<br />\nDESPU&Eacute;S DE LA ESCUELA = &iexcl;HORA DE DIVERSI&Oacute;N! &nbsp;🎨🕹️</p>\n\n<p><strong>Every Friday: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Cada viernes:</strong></p>\n\n<p>🃏 Mexican Bingo&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 🃏 Loteria</p>\n\n<p>✨ Crafts &amp; Projects &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;✨ Manualidades y proyectos<br />\n🎲 Games &amp; Activities &nbsp; &nbsp; &nbsp; &nbsp; 🎲 Juegos y actividades<br />\n💻 Computers &amp; Nintendo Switch 2 &nbsp; 💻 Computadoras y Nintendo Switch 2<br />\n🍎 Refreshments Provided! &nbsp; &nbsp; 🍎 &iexcl;Se ofrecen refrigerios!</p>\n\n<p>Build, create, play, and make friends! &nbsp;<br />\n&iexcl;Construye, crea, juega y haz amigos!</p>\n\n<p>Ages 4 &amp;+ / Edades 4 &amp;+</p>\n\n<p>📧 More info / M&aacute;s informaci&oacute;n:&nbsp;</p>\n\n<p>Call: 201-547-4541 Email: criolla@jclibrary.org</p>",
+    "link": "https://jclibrary.libcal.com/event/18211442",
+    "date": "2027-01-22",
+    "day_of_week": "Friday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "PGML-Biblioteca Criolla",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Biblioteca Criolla Events",
+      "Popular Events > Children Events",
+      "Popular Events > Fun and Games Events"
+    ]
+  },
+  {
+    "title": "Biblioteca Criolla Hora de Cuentos | Storytime at Biblioteca Criolla",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Monday, January 25, 2027<br/> <strong>Time:</strong> 10:30am - 11:30am<br/> <strong>Presenter:</strong> Amanda and Elisa<br/> <strong>Location:</strong>  PGML-Biblioteca Criolla<br/>  <p>Bilingual Story Hour with Amanda &amp; Elisa</p>\n\n<p>Stories, Songs, and Fun in English &amp; Spanish!</p>\n\n<p><strong>Come early to secure your spot</strong></p>\n\n<p>Hora de Cuentos Bilingual con Amanda, y Elisa</p>\n\n<p>Canciones y cuentos muy divertidos en Ingles y Espanol</p>\n\n<p><strong>Llega temprano para asegurar tu lugar.</strong></p>",
+    "link": "https://jclibrary.libcal.com/event/18156356",
+    "date": "2027-01-25",
+    "day_of_week": "Monday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "end_time": "11:30:00",
+    "location": "PGML-Biblioteca Criolla",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Biblioteca Criolla Events",
+      "Popular Events > Children Events",
+      "Popular Events > Storytime Events"
+    ]
+  },
+  {
+    "title": "Fuse Beads w/ Ms. Julie (Ages 8 and up)",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Monday, January 25, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/> <strong>Presenter:</strong> Julie Metri<br/> <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Join Ms. Julie to create a cool fuse bead design!</p>\n\n<p>*Open to ages 8 and up. Registration required.*</p>",
+    "link": "https://jclibrary.libcal.com/event/18226812",
+    "date": "2027-01-25",
+    "day_of_week": "Monday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "PGML- Bonetti Room",
+    "audience": "Children (6-11)",
+    "categories": [
+      "January"
+    ]
+  },
+  {
+    "title": "Born 2 Move | Nacido para Moverse",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 10:30am - 11:30am<br/> <strong>Presenter:</strong> Amanda Domingues & Elisa Loria<br/> <strong>Location:</strong>  PGML-Biblioteca Criolla<br/>  <p>A Bilingual Bingo &amp; Dance movement session for toddlers and their guardians.</p>\n\n<p>Una sesi&oacute;n biling&uuml;e de Bingo y movimiento al ritmo de la m&uacute;sica para ni&ntilde;os peque&ntilde;os y sus padres o cuidadores.</p>\n\n<p><strong>Come early to secure your spot</strong></p>\n\n<p><strong>Llegu&eacute;</strong><strong>&nbsp;temprano para asegurar tu lugar</strong></p>",
+    "link": "https://jclibrary.libcal.com/event/18184653",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "end_time": "11:30:00",
+    "location": "PGML-Biblioteca Criolla",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Biblioteca Criolla Events",
+      "Popular Events > Fun and Games Events",
+      "Popular Events > Music and Dance Events"
+    ]
+  },
+  {
+    "title": "Lunar New Year: Chinese Herbal Sachet-Making Workshop",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 5:00pm - 7:00pm<br/>  <strong>Location:</strong>  PGML - Fourth Floor Multipurpose Room<br/>  <p>Welcome the Lunar New Year by exploring the beauty and tradition of Chinese herbal sachets. Participants will learn about the cultural significance of these aromatic pouches and create their own sachet using a selection of fragrant herbs and botanicals. Take part in this hands-on cultural experience and create a unique keepsake to welcome good fortune, happiness, and positive energy in the new year!</p>\n\n<p>Advance registration is required, as seating is limited.</p>",
+    "link": "https://jclibrary.libcal.com/event/17791689",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "17:00:00",
+    "formatted_time": "05:00 PM",
+    "end_time": "19:00:00",
+    "location": "PGML - Fourth Floor Multipurpose Room",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > All-Ages Events",
+      "Popular Events > Cultural Celebrations",
       "Popular Events > Family Events"
+    ]
+  },
+  {
+    "title": "Bonetti Storytime",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 11:00am - 11:30am<br/> <strong>Presenter:</strong> Aleksandra Brittain<br/> <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Come read a few stories, sing, and dance with Ms. Aleks! This storytime is recommended for 6 months to 2 years.&nbsp;</p>\n\n<p>Registration information:&nbsp;</p>\n\n<ul>\n\t<li>This event is capacity-limited, due to space constraints and because a smaller group means a more focused, educational storytime!</li>\n\t<li>Attendees will be given a ticket upon entry to the Bonetti Room. Before we start storytime, we will collect tickets.&nbsp;<strong>No tickets = no entry to today&#39;s storytime.</strong></li>\n\t<li>The doors will be closed at 11 AM, and <strong>no one will be admitted after this time&nbsp;</strong>until storytime is over at 11:30.</li>\n\t<li>The same books and songs will be read on Wednesdays and Thursdays! Please choose which one works best for your schedule.&nbsp;</li>\n</ul>",
+    "link": "https://jclibrary.libcal.com/event/18215086",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "11:00:00",
+    "formatted_time": "11:00 AM",
+    "end_time": "11:30:00",
+    "location": "PGML- Bonetti Room",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Storytime Events"
+    ]
+  },
+  {
+    "title": "Little Builders Club / Club de pequeños constructores",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 11:30am - 12:30pm<br/>  <strong>Location:</strong>  PGML-Biblioteca Criolla<br/>  <p>Join us for fun time to create and build new things. &Uacute;nase a nosotros para divertirse creando y construyendo cosas nuevas.</p>\n\n<p>Every Wednesday | Cada Miercoles</p>\n\n<p>January | Enero 27 - May | Mayo 19</p>\n\n<p>11:00AM- 12:00PM</p>\n",
+    "link": "https://jclibrary.libcal.com/event/18232806",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "11:30:00",
+    "formatted_time": "11:30 AM",
+    "end_time": "12:30:00",
+    "location": "PGML-Biblioteca Criolla",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Biblioteca Criolla Events",
+      "Popular Events > Children Events",
+      "Popular Events > Family Events"
+    ]
+  },
+  {
+    "title": "Bonetti Storytime",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Thursday, January 28, 2027<br/> <strong>Time:</strong> 2:00pm - 2:30pm<br/> <strong>Presenter:</strong> Aleksandra Brittain<br/> <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Come read a few stories, sing, and dance with Ms. Aleks! This storytime is recommended for 6 months to 2 years.&nbsp;</p>\n\n<p>Registration information:&nbsp;</p>\n\n<ul>\n\t<li>This event is capacity-limited, due to space constraints and because a smaller group means a more focused, educational storytime!</li>\n\t<li>Attendees will be given a ticket upon entry to the Bonetti Room. Before we start storytime, we will collect tickets.&nbsp;<strong>No tickets = no entry to today&#39;s storytime.</strong></li>\n\t<li>The doors will be closed at 11 AM, and <strong>no one will be admitted after this time&nbsp;</strong>until storytime is over at 11:30.</li>\n\t<li>The same books and songs will be read on Wednesdays and Thursdays! Please choose which one works best for your schedule.&nbsp;</li>\n</ul>",
+    "link": "https://jclibrary.libcal.com/event/18215179",
+    "date": "2027-01-28",
+    "day_of_week": "Thursday",
+    "start_time": "14:00:00",
+    "formatted_time": "02:00 PM",
+    "end_time": "14:30:00",
+    "location": "PGML- Bonetti Room",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Storytime Events"
+    ]
+  },
+  {
+    "title": "Tarde de Cuentos y Manualidades | Storytime and crafts in the Afternoon",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Thursday, January 28, 2027<br/> <strong>Time:</strong> 4:00pm - 5:00pm<br/> <strong>Presenter:</strong> Amanda Dominguez<br/> <strong>Location:</strong>  PGML-Biblioteca Criolla<br/>  <p>Join us for an afternoon of Bilingual Stories and Crafts</p>\n\n<p>Bienvenidos a una tarde the cuentos y manualidades</p>",
+    "link": "https://jclibrary.libcal.com/event/18211886",
+    "date": "2027-01-28",
+    "day_of_week": "Thursday",
+    "start_time": "16:00:00",
+    "formatted_time": "04:00 PM",
+    "end_time": "17:00:00",
+    "location": "PGML-Biblioteca Criolla",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Arts and Crafts Events",
+      "Popular Events > Biblioteca Criolla Events",
+      "Popular Events > Storytime Events"
+    ]
+  },
+  {
+    "title": "Bingo",
+    "calendar_source": "Priscilla Gardner Main Library",
+    "calendar_id": 17419,
+    "description": "<strong>Date:</strong> Thursday, January 28, 2027<br/> <strong>Time:</strong> 5:00pm - 6:00pm<br/> <strong>Presenter:</strong> Bonetti Children's Department Saff<br/> <strong>Location:</strong>  PGML- Bonetti Room<br/>  <p>Come join our Bingo Night! Win cool prizes while having fun with family and friends.</p>\n\n<p>This activity is intended for ages 5 and up. Children who are not 5 or older will not be permitted to participate.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18288293",
+    "date": "2027-01-28",
+    "day_of_week": "Thursday",
+    "start_time": "17:00:00",
+    "formatted_time": "05:00 PM",
+    "end_time": "18:00:00",
+    "location": "PGML- Bonetti Room",
+    "audience": "Children (6-11)",
+    "categories": [
+      "January"
     ]
   },
   {
@@ -464,17 +626,73 @@
     ]
   },
   {
-    "title": "Story Hour with Miss Sheena",
-    "calendar_source": "West Bergen Branch",
-    "calendar_id": 17421,
-    "description": "<strong>Date:</strong> Wednesday, December 23, 2026<br/> <strong>Time:</strong> 10:00am - 11:00am<br/> <strong>Presenter:</strong> Sheena Henry<br/> <strong>Location:</strong>  West Bergen Branch<br/>  <p>Join us for a fun and educational story hour with Miss Sheena!</p>\n\n<p>All children are capable of learning with the proper support. Such as differentiated instruction, visual aids, and hands-on activities, can help children thrive. My goal during story hour is to help prepare children for preschool and a foundation for lifelong learning.</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>\n\n<p>&nbsp;</p>",
-    "link": "https://jclibrary.libcal.com/event/17671956",
-    "date": "2026-12-23",
+    "title": "Confidence Takes Us Beyond",
+    "calendar_source": "Earl A. Morgan Branch (Greenville)",
+    "calendar_id": 17420,
+    "description": "<strong>Date:</strong> Monday, January 25, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Earl A Morgan Auditorium<br/>  <p>Every young person in the room already has a story. Most of them have been told who they are. Confidence Takes Us Beyond gives them the pen back. Confidence is not something we can lecture into a young person. It gets built the same way a muscle does: in small reps, in front of people who are rooting for you. Over eight weeks, participants write about who they are, where they come from, what they carry and where they are going, and then they practice saying it out loud. Every week the room gets a little bigger and the voice gets a little stronger, until the last session, when they stand up and share their work with the people who matter to them. Write it. Own it. Say it. Go beyond. This program will be hosted by Mario Wright. Wright is a writer, poet and community builder born and raised in Newark, NJ, and the founder of Beyond City Limits Inc. He is the author of five published books, including Poetic Freedom I: Born a Caged Bird, and the children&rsquo;s books The Janitor and The Librarian: No Such Thing as a Bad Child. He has taught youth at Crossroads Youth Center, taught writing with Prison Writes and served as Creative Arts Coordinator at The Fortune Society.</p>\n",
+    "link": "https://jclibrary.libcal.com/event/18066176",
+    "date": "2027-01-25",
+    "day_of_week": "Monday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "Earl A Morgan Auditorium",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events",
+      "Popular Events > Health and Wellness Events",
+      "Popular Events > Teen Programs"
+    ]
+  },
+  {
+    "title": "D.O.L.L. House - Deserving Opportunities for Lovely Ladies",
+    "calendar_source": "Earl A. Morgan Branch (Greenville)",
+    "calendar_id": 17420,
+    "description": "<strong>Date:</strong> Monday, January 25, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Morgan Classroom MO B04<br/>  <p>Calling all young women ages 9-13! This eight-week creative leadership and confidence program for girls will feature character development, creative expression, and a final presentation. The program is facilitated by Daria Jones, recording artist, educator, and founder of D.O.L.L. House NJ, in collaboration with the Jersey City Free Public Library&rsquo;s Earl A. Morgan Branch.&nbsp;</p>\n",
+    "link": "https://jclibrary.libcal.com/event/17851898",
+    "date": "2027-01-25",
+    "day_of_week": "Monday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "Morgan Classroom MO B04",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events",
+      "Popular Events > Health and Wellness Events",
+      "Popular Events > Teen Programs"
+    ]
+  },
+  {
+    "title": "Movie Night - Cozy Classics",
+    "calendar_source": "Earl A. Morgan Branch (Greenville)",
+    "calendar_id": 17420,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 5:00pm - 7:00pm<br/>  <strong>Location:</strong>  Earl A Morgan Auditorium<br/>  <p>Get ready for movie night at the Earl Morgan Library! Visit anytime to vote on your pick for this month&#39;s movie, and don&#39;t forget to come back to see your choice on the big screen with your friends and some popcorn. This month&#39;s movies are all cozy classics, so be sure to stop by soon to lock in your choice today!</p>",
+    "link": "https://jclibrary.libcal.com/event/17932848",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "17:00:00",
+    "formatted_time": "05:00 PM",
+    "end_time": "19:00:00",
+    "location": "Earl A Morgan Auditorium",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events",
+      "Popular Events > Teen Programs"
+    ]
+  },
+  {
+    "title": "Tiny Tales Storytime",
+    "calendar_source": "Earl A. Morgan Branch (Greenville)",
+    "calendar_id": 17420,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 10:30am - 11:00pm<br/>  <strong>Location:</strong>  Earl Morgan Branch<br/>  ",
+    "link": "https://jclibrary.libcal.com/event/18203274",
+    "date": "2027-01-27",
     "day_of_week": "Wednesday",
-    "start_time": "10:00:00",
-    "formatted_time": "10:00 AM",
-    "end_time": "11:00:00",
-    "location": "West Bergen Branch",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "end_time": "23:00:00",
+    "location": "Earl Morgan Branch",
     "audience": "Early Childhood (0-5)",
     "categories": [
       "Popular Events > Storytime Events"
@@ -515,20 +733,20 @@
     ]
   },
   {
-    "title": "Toddler Time",
-    "calendar_source": "Pavonia Branch",
-    "calendar_id": 17422,
-    "description": "<strong>Date:</strong> Tuesday, December 22, 2026<br/> <strong>Time:</strong> 10:30am - 11:30am<br/> <strong>Presenter:</strong> Angelita Tubungbanua & Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p>Join us for a fun and relaxed playtime where toddlers can explore, play with toys, and socialize with other children. A great opportunity for little ones to practice sharing, build friendships, and enjoy free play with their caregivers.</p>\n\n<p><strong>For ages 1-3.</strong> No registration is needed.&nbsp;</p>\n\n<p>For more information email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>\n",
-    "link": "https://jclibrary.libcal.com/event/18091552",
-    "date": "2026-12-22",
-    "day_of_week": "Tuesday",
-    "start_time": "10:30:00",
-    "formatted_time": "10:30 AM",
-    "end_time": "11:30:00",
-    "location": "Pavonia Branch",
+    "title": "Snapology Robotics ( For Ages 5-10)",
+    "calendar_source": "West Bergen Branch",
+    "calendar_id": 17421,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 4:30pm - 5:30pm<br/>  <strong>Location:</strong>  West Bergen Branch<br/>  <p><b><i data-olk-copy-source=\"MessageBody\">Snapology</i></b><i>&rsquo;s robotics program is designed for&nbsp;5-10 year olds, teaching kids to explore the world of robotics as they build robots using Spike Prime LEGO Robotics curriculum. This program offers hands-on STEM learning that goes well beyond typical activity programs. Through this program, kids get to:</i></p>\n\n<p><i>&nbsp;</i><i>&bull; Build real robots using LEGO-based components, developing fine motor skills and an intuitive understanding of engineering and mechanical design</i></p>\n\n<p><i>&bull; Learn to code their robots using a block-based programming interface designed specifically for young learners, introducing core computational thinking concepts in an accessible way</i></p>\n\n<p><i>&bull; Practice debugging and problem-solving as they test their robots, troubleshoot issues, and iterate on their designs &mdash; a skill that builds resilience and critical thinking far beyond the robotics itself</i></p>\n\n<p><i>&bull; Work collaboratively in a team setting, strengthening communication and cooperative problem-solving</i></p>\n\n<p><i>&nbsp;</i><i>What makes this program particularly valuable is the balance it strikes between structured learning and creative exploration. Kids aren&#39;t just following instructions &mdash; they&#39;re actively experimenting, making mistakes, and learning to work through them, which mirrors the real engineering design process in a way that&#39;s both educational and genuinely fun for this age group.</i></p>",
+    "link": "https://jclibrary.libcal.com/event/18110815",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "16:30:00",
+    "formatted_time": "04:30 PM",
+    "end_time": "17:30:00",
+    "location": "West Bergen Branch",
     "audience": "Children (6-11)",
     "categories": [
-      "Popular Events > Children Events"
+      "January"
     ]
   },
   {
@@ -993,41 +1211,139 @@
     ]
   },
   {
-    "title": "Story Time",
-    "calendar_source": "Miller Branch",
-    "calendar_id": 17423,
-    "description": "<strong>Date:</strong> Tuesday, December 22, 2026<br/> <strong>Time:</strong> 11:30am - 12:30pm<br/>  <strong>Location:</strong>  Miller Branch<br/>  <p>Join us at the library for a joyful Story Time filled with engaging books, songs, rhymes, and simple activities! Children will build early literacy skills, practice listening and participation, and enjoy time connecting with other young readers and caregivers.</p>\n\n<p>This program is designed for young children and their caregivers. No registration is required - just bring your curiosity and get ready for stories and fun!</p>\n\n<p>Ideal for ages 0 - 5.</p>\n\n<p>Located at Miller Branch - 489 Bergen Ave, Jersey City, NJ 07304</p>",
-    "link": "https://jclibrary.libcal.com/event/18185138",
-    "date": "2026-12-22",
-    "day_of_week": "Tuesday",
-    "start_time": "11:30:00",
-    "formatted_time": "11:30 AM",
-    "end_time": "12:30:00",
-    "location": "Miller Branch",
-    "audience": "Early Childhood (0-5)",
+    "title": "Decorate a Snowman Contest",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Friday, January 22, 2027<br/> <strong>Time:</strong> 9:00am - 4:30pm<br/> <strong>Presenter:</strong> Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p data-end=\"361\" data-start=\"130\">Showoff YOUR Creativity at Pavonia Branch&rsquo;s Snowman Contest!&nbsp;</p>\n\n<p><strong>How to Enter:</strong></p>\n\n<ul>\n\t<li>Pick up a snowman template at the Pavonia Branch Library.</li>\n\t<li>Get creative! You can use crayons, markers, glitter&mdash;anything you like. Remember, the most elaborate snowman won&rsquo;t automatically win. We&rsquo;re giving big points for personality and creativity!</li>\n\t<li>Name your snowman. The name will be judged along with your artwork, so choose one that fits your snowman&rsquo;s look and personality.</li>\n\t<li>Submit your entry. When you&rsquo;re finished, drop off your snowman and give it to any staff member at the Pavonia Branch. Please include your name, grade level, age, and contact information on the back. Deadline: All entries must be submitted by Friday, January 23. We will select two winners.</li>\n\t<li>Winners will be notified, and all entries will be displayed in the library on Friday, January 30.</li>\n</ul>\n\n<p>Prizes will be awarded for:</p>\n\n<ul>\n\t<li>Most Creative</li>\n\t<li>Most Colorful</li>\n</ul>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18086176",
+    "date": "2027-01-22",
+    "day_of_week": "Friday",
+    "start_time": "09:00:00",
+    "formatted_time": "09:00 AM",
+    "end_time": "16:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
     "categories": [
-      "Popular Events > Children Events",
-      "Popular Events > Storytime Events"
+      "Popular Events > Children Events"
     ]
   },
   {
-    "title": "Gingerbread House Workshop",
-    "calendar_source": "Miller Branch",
-    "calendar_id": 17423,
-    "description": "<strong>Date:</strong> Tuesday, December 22, 2026<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Miller Branch<br/>  <p>Families are invited to join us for a deliciously fun Gingerbread House Workshop! Registration is required and limited to 12 kits.</p>",
-    "link": "https://jclibrary.libcal.com/event/18038192",
-    "date": "2026-12-22",
+    "title": "Fun Fridays: Diamond Art",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Friday, January 22, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/> <strong>Presenter:</strong> Tyara Tucker & Angelita Tubangbunua<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p>Join us at Pavonia Branch Library for Fun Friday! Celebrate the winter season with a fun, creative winter craft.</p>\n\n<p>For ages 4-11.&nbsp;</p>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.</p>",
+    "link": "https://jclibrary.libcal.com/event/18090806",
+    "date": "2027-01-22",
+    "day_of_week": "Friday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Decorate a Snowman Contest",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Saturday, January 23, 2027<br/> <strong>Time:</strong> 9:00am - 4:30pm<br/> <strong>Presenter:</strong> Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p data-end=\"361\" data-start=\"130\">Showoff YOUR Creativity at Pavonia Branch&rsquo;s Snowman Contest!&nbsp;</p>\n\n<p><strong>How to Enter:</strong></p>\n\n<ul>\n\t<li>Pick up a snowman template at the Pavonia Branch Library.</li>\n\t<li>Get creative! You can use crayons, markers, glitter&mdash;anything you like. Remember, the most elaborate snowman won&rsquo;t automatically win. We&rsquo;re giving big points for personality and creativity!</li>\n\t<li>Name your snowman. The name will be judged along with your artwork, so choose one that fits your snowman&rsquo;s look and personality.</li>\n\t<li>Submit your entry. When you&rsquo;re finished, drop off your snowman and give it to any staff member at the Pavonia Branch. Please include your name, grade level, age, and contact information on the back. Deadline: All entries must be submitted by Friday, January 23. We will select two winners.</li>\n\t<li>Winners will be notified, and all entries will be displayed in the library on Friday, January 30.</li>\n</ul>\n\n<p>Prizes will be awarded for:</p>\n\n<ul>\n\t<li>Most Creative</li>\n\t<li>Most Colorful</li>\n</ul>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18086177",
+    "date": "2027-01-23",
+    "day_of_week": "Saturday",
+    "start_time": "09:00:00",
+    "formatted_time": "09:00 AM",
+    "end_time": "16:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Decorate a Snowman Contest",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Monday, January 25, 2027<br/> <strong>Time:</strong> 12:00pm - 7:30pm<br/> <strong>Presenter:</strong> Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p data-end=\"361\" data-start=\"130\">Showoff YOUR Creativity at Pavonia Branch&rsquo;s Snowman Contest!&nbsp;</p>\n\n<p><strong>How to Enter:</strong></p>\n\n<ul>\n\t<li>Pick up a snowman template at the Pavonia Branch Library.</li>\n\t<li>Get creative! You can use crayons, markers, glitter&mdash;anything you like. Remember, the most elaborate snowman won&rsquo;t automatically win. We&rsquo;re giving big points for personality and creativity!</li>\n\t<li>Name your snowman. The name will be judged along with your artwork, so choose one that fits your snowman&rsquo;s look and personality.</li>\n\t<li>Submit your entry. When you&rsquo;re finished, drop off your snowman and give it to any staff member at the Pavonia Branch. Please include your name, grade level, age, and contact information on the back. Deadline: All entries must be submitted by Friday, January 23. We will select two winners.</li>\n\t<li>Winners will be notified, and all entries will be displayed in the library on Friday, January 30.</li>\n</ul>\n\n<p>Prizes will be awarded for:</p>\n\n<ul>\n\t<li>Most Creative</li>\n\t<li>Most Colorful</li>\n</ul>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18086179",
+    "date": "2027-01-25",
+    "day_of_week": "Monday",
+    "start_time": "12:00:00",
+    "formatted_time": "12:00 PM",
+    "end_time": "19:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Decorate a Snowman Contest",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 10:00am - 5:30pm<br/> <strong>Presenter:</strong> Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p data-end=\"361\" data-start=\"130\">Showoff YOUR Creativity at Pavonia Branch&rsquo;s Snowman Contest!&nbsp;</p>\n\n<p><strong>How to Enter:</strong></p>\n\n<ul>\n\t<li>Pick up a snowman template at the Pavonia Branch Library.</li>\n\t<li>Get creative! You can use crayons, markers, glitter&mdash;anything you like. Remember, the most elaborate snowman won&rsquo;t automatically win. We&rsquo;re giving big points for personality and creativity!</li>\n\t<li>Name your snowman. The name will be judged along with your artwork, so choose one that fits your snowman&rsquo;s look and personality.</li>\n\t<li>Submit your entry. When you&rsquo;re finished, drop off your snowman and give it to any staff member at the Pavonia Branch. Please include your name, grade level, age, and contact information on the back. Deadline: All entries must be submitted by Friday, January 23. We will select two winners.</li>\n\t<li>Winners will be notified, and all entries will be displayed in the library on Friday, January 30.</li>\n</ul>\n\n<p>Prizes will be awarded for:</p>\n\n<ul>\n\t<li>Most Creative</li>\n\t<li>Most Colorful</li>\n</ul>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18086180",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "10:00:00",
+    "formatted_time": "10:00 AM",
+    "end_time": "17:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Words Beyond Worlds",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/> <strong>Presenter:</strong> Words Beyond Worlds<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p>Words Beyond Worlds is an organization dedicated to supporting and empowering ESL students through a range of services, including tutoring, conversation practice, cultural exchange activities, mentorship programs, and tailored resources. We create an inclusive environment where all students can flourish, build confidence, and forge meaningful connections.&nbsp;</p>\n\n<p>We are currently seeking <strong>students ages 5 to 11 </strong>who would like support in English. We offer homework help, ESL instruction, personalized reading and writing practice, vocabulary building, grammar support, speaking and conversation practice, and guided activities to strengthen overall communication skills. For any inquiries, please contact&nbsp;<a data-linkindex=\"1\" href=\"mailto:wordsbeyondworlds@gmail.com\" title=\"mailto:wordsbeyondworlds@gmail.com\">wordsbeyondworlds@gmail.com</a></p>\n\n<p><strong>REGISTRATION IS REQUIRED!&nbsp;</strong></p>\n\n<p><span style=\"font-size:16px;\"><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdesu9QI2H2cZUVmFVnyStwz6SL8VOSA01VoO0weUIS9EG3Zg/viewform\">REGISTER HERE</a></span></p>",
+    "link": "https://jclibrary.libcal.com/event/18190216",
+    "date": "2027-01-26",
     "day_of_week": "Tuesday",
     "start_time": "15:30:00",
     "formatted_time": "03:30 PM",
     "end_time": "16:30:00",
-    "location": "Miller Branch",
+    "location": "Pavonia Branch",
     "audience": "Children (6-11)",
     "categories": [
-      "December",
-      "December > Christmas",
-      "Popular Events > Children Events",
-      "Popular Events > Family Events"
+      "April"
+    ]
+  },
+  {
+    "title": "Decorate a Snowman Contest",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 10:00am - 5:30pm<br/> <strong>Presenter:</strong> Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p data-end=\"361\" data-start=\"130\">Showoff YOUR Creativity at Pavonia Branch&rsquo;s Snowman Contest!&nbsp;</p>\n\n<p><strong>How to Enter:</strong></p>\n\n<ul>\n\t<li>Pick up a snowman template at the Pavonia Branch Library.</li>\n\t<li>Get creative! You can use crayons, markers, glitter&mdash;anything you like. Remember, the most elaborate snowman won&rsquo;t automatically win. We&rsquo;re giving big points for personality and creativity!</li>\n\t<li>Name your snowman. The name will be judged along with your artwork, so choose one that fits your snowman&rsquo;s look and personality.</li>\n\t<li>Submit your entry. When you&rsquo;re finished, drop off your snowman and give it to any staff member at the Pavonia Branch. Please include your name, grade level, age, and contact information on the back. Deadline: All entries must be submitted by Friday, January 23. We will select two winners.</li>\n\t<li>Winners will be notified, and all entries will be displayed in the library on Friday, January 30.</li>\n</ul>\n\n<p>Prizes will be awarded for:</p>\n\n<ul>\n\t<li>Most Creative</li>\n\t<li>Most Colorful</li>\n</ul>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18086181",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "10:00:00",
+    "formatted_time": "10:00 AM",
+    "end_time": "17:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Decorate a Snowman Contest",
+    "calendar_source": "Pavonia Branch",
+    "calendar_id": 17422,
+    "description": "<strong>Date:</strong> Thursday, January 28, 2027<br/> <strong>Time:</strong> 10:00am - 5:30pm<br/> <strong>Presenter:</strong> Tyara Tucker<br/> <strong>Location:</strong>  Pavonia Branch<br/>  <p data-end=\"361\" data-start=\"130\">Showoff YOUR Creativity at Pavonia Branch&rsquo;s Snowman Contest!&nbsp;</p>\n\n<p><strong>How to Enter:</strong></p>\n\n<ul>\n\t<li>Pick up a snowman template at the Pavonia Branch Library.</li>\n\t<li>Get creative! You can use crayons, markers, glitter&mdash;anything you like. Remember, the most elaborate snowman won&rsquo;t automatically win. We&rsquo;re giving big points for personality and creativity!</li>\n\t<li>Name your snowman. The name will be judged along with your artwork, so choose one that fits your snowman&rsquo;s look and personality.</li>\n\t<li>Submit your entry. When you&rsquo;re finished, drop off your snowman and give it to any staff member at the Pavonia Branch. Please include your name, grade level, age, and contact information on the back. Deadline: All entries must be submitted by Friday, January 23. We will select two winners.</li>\n\t<li>Winners will be notified, and all entries will be displayed in the library on Friday, January 30.</li>\n</ul>\n\n<p>Prizes will be awarded for:</p>\n\n<ul>\n\t<li>Most Creative</li>\n\t<li>Most Colorful</li>\n</ul>\n\n<p>For more info email pavoniabranch@jclibrary.org or call us at (201) 547-4808.&nbsp;</p>",
+    "link": "https://jclibrary.libcal.com/event/18086182",
+    "date": "2027-01-28",
+    "day_of_week": "Thursday",
+    "start_time": "10:00:00",
+    "formatted_time": "10:00 AM",
+    "end_time": "17:30:00",
+    "location": "Pavonia Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Children Events"
     ]
   },
   {
@@ -1216,22 +1532,39 @@
     ]
   },
   {
-    "title": "WINTER THEMED DIAMOND PAINTING FOR CHILDREN AGES 5-10",
-    "calendar_source": "Marion Branch",
-    "calendar_id": 17424,
-    "description": "<strong>Date:</strong> Tuesday, December 22, 2026<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Marion Branch<br/>  <p>Even if the snow has not yet started fall, children ages 5 - 10, can immerse themselves in imaginary snow while they &quot;paint&quot; snowflake magnets and keychains with sparkling &quot;diamonds&quot;!<br />\n<br />\nWe appreciate and thank you for your prompt arrival. The activity will end at 4:30 pm.<br />\n<br />\nShould you have questions, please call 201-547-4552</p>",
-    "link": "https://jclibrary.libcal.com/event/18128926",
-    "date": "2026-12-22",
-    "day_of_week": "Tuesday",
+    "title": "Kids Bingo Night",
+    "calendar_source": "Miller Branch",
+    "calendar_id": 17423,
+    "description": "<strong>Date:</strong> Friday, January 22, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Miller Branch<br/>  <p>Bring the whole family to <strong>Kids Bingo Night</strong> at the library! Children will enjoy a fun-filled afternoon of classic bingo, exciting prizes, and plenty of chances to cheer for a winning card.</p>\n\n<p>No prior experience is needed - our staff will explain how to play and help younger participants along the way. Prizes will be awarded throughout the program, so everyone will have a chance to join in the fun.</p>\n\n<p>This program is designed for children and their families.</p>",
+    "link": "https://jclibrary.libcal.com/event/18185234",
+    "date": "2027-01-22",
+    "day_of_week": "Friday",
     "start_time": "15:30:00",
     "formatted_time": "03:30 PM",
     "end_time": "16:30:00",
-    "location": "Marion Branch",
+    "location": "Miller Branch",
     "audience": "Children (6-11)",
     "categories": [
-      "December",
-      "Popular Events > Arts and Crafts Events",
-      "Popular Events > Children Events"
+      "Popular Events",
+      "Popular Events > Fun and Games Events"
+    ]
+  },
+  {
+    "title": "Story Time",
+    "calendar_source": "Miller Branch",
+    "calendar_id": 17423,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 11:30am - 12:30pm<br/>  <strong>Location:</strong>  Miller Branch<br/>  <p>Join us at the library for a joyful Story Time filled with engaging books, songs, rhymes, and simple activities! Children will build early literacy skills, practice listening and participation, and enjoy time connecting with other young readers and caregivers.</p>\n\n<p>This program is designed for young children and their caregivers. No registration is required - just bring your curiosity and get ready for stories and fun!</p>\n\n<p>Ideal for ages 0 - 5.</p>\n\n<p>Located at Miller Branch - 489 Bergen Ave, Jersey City, NJ 07304</p>",
+    "link": "https://jclibrary.libcal.com/event/18185143",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "11:30:00",
+    "formatted_time": "11:30 AM",
+    "end_time": "12:30:00",
+    "location": "Miller Branch",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Children Events",
+      "Popular Events > Storytime Events"
     ]
   },
   {
@@ -1332,6 +1665,25 @@
     ]
   },
   {
+    "title": "Children's Diamond Painting Winter Craft",
+    "calendar_source": "Marion Branch",
+    "calendar_id": 17424,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Marion Branch<br/>  ",
+    "link": "https://jclibrary.libcal.com/event/18088997",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "Marion Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "January",
+      "Popular Events > Arts and Crafts Events",
+      "Popular Events > Children Events"
+    ]
+  },
+  {
     "title": "Storytime with Dashawn Simms",
     "calendar_source": "Lafayette Branch",
     "calendar_id": 17425,
@@ -1368,21 +1720,20 @@
     ]
   },
   {
-    "title": "Youth Chess Club",
-    "calendar_source": "Heights Branch",
-    "calendar_id": 17426,
-    "description": "<strong>Date:</strong> Monday, December 21, 2026<br/> <strong>Time:</strong> 4:00pm - 5:00pm<br/>  <strong>Location:</strong>  Heights Branch<br/>  <p style=\"margin-bottom:11px\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">The Youth Chess Club provides a welcoming and engaging space for teens to enjoy friendly games, improve their chess skills, and explore new strategies. </span></span></span></p>\n\n<p style=\"margin-bottom:11px\"><span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,sans-serif\">Open to all skill levels, (Ages 8+) the club fosters a supportive community where participants can develop critical thinking, problem-solving, and strategic skills while having fun and making new friends.</span></span></span></p>\n\n<p style=\"margin-bottom:11px\">&nbsp;</p>\n",
-    "link": "https://jclibrary.libcal.com/event/16989773",
-    "date": "2026-12-21",
-    "day_of_week": "Monday",
-    "start_time": "16:00:00",
-    "formatted_time": "04:00 PM",
-    "end_time": "17:00:00",
-    "location": "Heights Branch",
+    "title": "Snapology",
+    "calendar_source": "Lafayette Branch",
+    "calendar_id": 17425,
+    "description": "<strong>Date:</strong> Saturday, January 23, 2027<br/> <strong>Time:</strong> 11:00am - 12:30pm<br/> <strong>Presenter:</strong> Tony Williams<br/> <strong>Location:</strong>  Lafayette Branch<br/>  <p><b><i data-olk-copy-source=\"MessageBody\">Snapology is a robotics</i></b><i>&nbsp;program designed for&nbsp;5&ndash;10-year-olds&nbsp;</i><i>that offers hands-on STEM learning that goes well beyond typical activity programs</i>.&nbsp; Kids get to:</p>\n\n<p><i>&bull; Build real robots using LEGO-based components, developing fine motor skills and an intuitive understanding of engineering and mechanical design</i></p>\n\n<p><i>&bull; Learn to code their robots using a block-based programming interface designed specifically for young learners, introducing core computational thinking concepts in an accessible way</i></p>\n\n<p><i>&bull; Practice debugging and problem-solving as they test their robots, troubleshoot issues, and iterate on their designs &mdash; a skill that builds resilience and critical thinking far beyond the robotics itself</i></p>\n\n<p><i>&bull; Work collaboratively in a team setting, strengthening communication and cooperative problem-solving.</i></p>\n\n<p><i>&nbsp;</i></p>",
+    "link": "https://jclibrary.libcal.com/event/17871241",
+    "date": "2027-01-23",
+    "day_of_week": "Saturday",
+    "start_time": "11:00:00",
+    "formatted_time": "11:00 AM",
+    "end_time": "12:30:00",
+    "location": "Lafayette Branch",
     "audience": "Children (6-11)",
     "categories": [
-      "Popular Events > S.T.E.A.M/ST.E.M Programs",
-      "Popular Events > Teen Programs"
+      "Popular Events > Educational Workshops"
     ]
   },
   {
@@ -1506,20 +1857,74 @@
     ]
   },
   {
-    "title": "Candle Painting for Kwanzaa",
-    "calendar_source": "Glenn D. Cunningham Branch",
-    "calendar_id": 17427,
-    "description": "<strong>Date:</strong> Monday, December 21, 2026<br/> <strong>Time:</strong> 4:00pm - 5:00pm<br/>  <strong>Location:</strong>  Glenn D. Cunningham Branch<br/>  ",
-    "link": "https://jclibrary.libcal.com/event/18031043",
-    "date": "2026-12-21",
-    "day_of_week": "Monday",
+    "title": "Setting Your 7th Grader Up for Success",
+    "calendar_source": "Heights Branch",
+    "calendar_id": 17426,
+    "description": "<strong>Date:</strong> Saturday, January 23, 2027<br/> <strong>Time:</strong> 2:00pm - 3:30pm<br/>  <strong>Location:</strong>  Heights Branch<br/>  <p><strong>Join us for an Informative Presentation!</strong></p>\n\n<p>Join Jane Urry from JC Admission for an informative presentation designed to help 7th-grade families prepare for the 8th-grade high school application process.</p>\n\n<p><strong>Topics will include:</strong></p>\n\n<ul>\n\t<li>High school application preparation</li>\n\t<li>Summer camp opportunities</li>\n\t<li>Test preparation tips</li>\n\t<li>And much more!</li>\n</ul>\n\n<p><strong>Hosted by Jane Urry of JC Admission</strong></p>\n\n<p><strong>Refreshments will be served!</strong></p>",
+    "link": "https://jclibrary.libcal.com/event/17585262",
+    "date": "2027-01-23",
+    "day_of_week": "Saturday",
+    "start_time": "14:00:00",
+    "formatted_time": "02:00 PM",
+    "end_time": "15:30:00",
+    "location": "Heights Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "Popular Events > Educational Workshops",
+      "Popular Events > Teen Programs"
+    ]
+  },
+  {
+    "title": "Speak Your Story",
+    "calendar_source": "Heights Branch",
+    "calendar_id": 17426,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 4:00pm - 5:00pm<br/>  <strong>Location:</strong>  Heights Branch<br/>  <p><span style=\"font-size:16px;\"><span style=\"font-family:Georgia,serif;\">Join licensed speech pathologist Natalie for a speech-based storytime. We will focus on mouth articulation, phonics, and overall speech development. </span></span></p>\n\n<p><span style=\"font-size:16px;\"><span style=\"font-family:Georgia,serif;\">Registration is required and will open two weeks before the program (held after school on 1/26). Limit of 20 children (ages 3-6).</span></span></p>",
+    "link": "https://jclibrary.libcal.com/event/18225774",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
     "start_time": "16:00:00",
     "formatted_time": "04:00 PM",
     "end_time": "17:00:00",
-    "location": "Glenn D. Cunningham Branch",
+    "location": "Heights Branch",
     "audience": "Children (6-11)",
     "categories": [
-      "December > Kwanzaa"
+      "January"
+    ]
+  },
+  {
+    "title": "Story Time in the Heights",
+    "calendar_source": "Heights Branch",
+    "calendar_id": 17426,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 10:30am - 12:00pm<br/> <strong>Presenter:</strong> Zoe Wilson<br/> <strong>Location:</strong>  Heights Branch<br/>  <p><span style=\"font-size:18px;\"><span style=\"font-family:Comic Sans MS,cursive;\">Join Miss Zoe for storytime fun every Wednesday (unless otherwise noted on the monthly schedule) between January 20th and June 16th! No registration is required, but only the first 25 children to enter (ages 0-5) will be allowed to stay.&nbsp;</span></span></p>\n\n<p><span style=\"font-size:18px;\"><span style=\"font-family:Comic Sans MS,cursive;\">The branch opens at 10:00 am, and story time begins at 10:30. The average story time includes multiple songs, 3-4 books, and (new in 2027) a brief phonics lesson. Miss Zoe will remain in the community room until 12:00 pm if parents/caretakers would like to feed their children or continue playing after story time concludes.&nbsp;</span></span></p>",
+    "link": "https://jclibrary.libcal.com/event/18215418",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "10:30:00",
+    "formatted_time": "10:30 AM",
+    "end_time": "12:00:00",
+    "location": "Heights Branch",
+    "audience": "Early Childhood (0-5)",
+    "categories": [
+      "Popular Events > Children Events"
+    ]
+  },
+  {
+    "title": "Lunar New Year:Chinese Herbal Sachet-Making Workshop",
+    "calendar_source": "Heights Branch",
+    "calendar_id": 17426,
+    "description": "<strong>Date:</strong> Thursday, January 28, 2027<br/> <strong>Time:</strong> 5:00pm - 6:00pm<br/>  <strong>Location:</strong>  Heights Branch<br/>  <p id=\"myModalLabel\">Welcome the Lunar New Year by exploring the beauty and tradition of Chinese herbal sachets. Participants will learn about the cultural significance of these aromatic pouches and create their own sachet using a selection of fragrant herbs and botanicals. Take part in this hands-on cultural experience and create a unique keepsake to welcome good fortune, happiness, and positive energy in the new year!</p>\n\n<p>&nbsp;</p>\n\n<p>Advance registration is required, as seating is limited.</p>",
+    "link": "https://jclibrary.libcal.com/event/17994105",
+    "date": "2027-01-28",
+    "day_of_week": "Thursday",
+    "start_time": "17:00:00",
+    "formatted_time": "05:00 PM",
+    "end_time": "18:00:00",
+    "location": "Heights Branch",
+    "audience": "Children (6-11)",
+    "categories": [
+      "February",
+      "Popular Events > Cultural Celebrations",
+      "Popular Events > Social Gatherings"
     ]
   },
   {
@@ -1591,22 +1996,20 @@
     ]
   },
   {
-    "title": "Storytime",
-    "calendar_source": "Five Corners Branch",
-    "calendar_id": 17430,
-    "description": "<strong>Date:</strong> Tuesday, December 22, 2026<br/> <strong>Time:</strong> 11:00am - 12:00pm<br/>  <strong>Location:</strong>  Five Corners Branch-  Multipurpose Space (Foyer), Five Corners Branch- Mildred Hunke Auditorium<br/>  <p>Come sing, play, and read with us! Every Tuesday at the Five Corners Branch.</p>",
-    "link": "https://jclibrary.libcal.com/event/18298865",
-    "date": "2026-12-22",
-    "day_of_week": "Tuesday",
-    "start_time": "11:00:00",
-    "formatted_time": "11:00 AM",
-    "end_time": "12:00:00",
-    "location": "Five Corners Branch-  Multipurpose Space (Foyer), Five Corners Branch- Mildred Hunke Auditorium",
-    "audience": "Early Childhood (0-5)",
+    "title": "Children's Theater Class by Storybuilders",
+    "calendar_source": "Glenn D. Cunningham Branch",
+    "calendar_id": 17427,
+    "description": "<strong>Date:</strong> Monday, January 25, 2027<br/> <strong>Time:</strong> 3:30pm - 4:30pm<br/>  <strong>Location:</strong>  Glenn D. Cunningham Branch<br/>  <p>Let your child explore creativity, express new ideas, and shine with confidence on stage.</p>",
+    "link": "https://jclibrary.libcal.com/event/17959907",
+    "date": "2027-01-25",
+    "day_of_week": "Monday",
+    "start_time": "15:30:00",
+    "formatted_time": "03:30 PM",
+    "end_time": "16:30:00",
+    "location": "Glenn D. Cunningham Branch",
+    "audience": "Children (6-11)",
     "categories": [
-      "Popular Events > Children Events",
-      "Popular Events > Family Events",
-      "Popular Events > Storytime Events"
+      "January"
     ]
   },
   {
@@ -1723,35 +2126,22 @@
     ]
   },
   {
-    "title": "Bookmobile Grab & Go Craft Kit",
-    "calendar_source": "Bookmobile",
-    "calendar_id": 17432,
-    "description": "<strong>Date:</strong> Monday, December 21, 2026<br/> <strong>Time:</strong> All Day Event<br/>  <strong>Location:</strong>  <br/>  <p><strong>Take the fun home with a FREE Grab &amp; Go Craft Kit from the bookmobile!</strong></p>\n\n<p><span style=\"display: none;\">&nbsp;</span>A different craft each month, every kit comes with an instructions.&nbsp;<span style=\"display: none;\">&nbsp;</span>Craft Kits are available&nbsp;during Bookmobile stops.&nbsp;</p>\n\n<p>Limited kits available each day, while supplies last. One kit per child.&nbsp;</p>",
-    "link": "https://jclibrary.libcal.com/event/17600451",
-    "date": "2026-12-21",
-    "day_of_week": "Monday",
-    "start_time": "00:00:00",
-    "formatted_time": "12:00 AM",
-    "end_time": "23:59:59",
-    "audience": "Children (6-11)",
-    "categories": [
-      "Popular Events > Arts and Crafts Events"
-    ]
-  },
-  {
-    "title": "Greater Bergen Head Start- 65-67 Ruby Brown Terr., Fable, Bookmobile Stop",
-    "calendar_source": "Bookmobile",
-    "calendar_id": 17432,
-    "description": "<strong>Date:</strong> Wednesday, December 23, 2026<br/> <strong>Time:</strong> 9:00am - 11:30am<br/>  <strong>Location:</strong>  <br/>  <p>The Bookmobile of the Jersey City Free Public Library is a gift from the Jersey City Free Public Library Foundation to the dedicated patrons of the city. It is a disabled-accessible, custom-designed Bookmobile with two public access computers, a DVD player for short films, and an eclectic collection of books.</p>\n\n<p>To apply for a free library card, visit the Bookmobile and bring a photo ID and proof that you live, work or attend school in Jersey City.</p>\n\n<p>In case of inclement weather or mechanical issues, JCFPL Bookmobile may be off the road or will arrive and depart the destination at stated times. For updates, information on holiday closures, locations, and more visit www.jclibrary.org/locations-a-hours/bookmobile. If the Bookmobile is not at its site, if you are interested in having the Bookmobile at your site, or, if you have any comments or concerns, please call: Mobile (201) 706-1870/ (551) 406-7445 or Office (201) 547-5666.</p>",
-    "link": "https://jclibrary.libcal.com/event/17756147",
-    "date": "2026-12-23",
-    "day_of_week": "Wednesday",
-    "start_time": "09:00:00",
-    "formatted_time": "09:00 AM",
-    "end_time": "11:30:00",
+    "title": "Storytime",
+    "calendar_source": "Five Corners Branch",
+    "calendar_id": 17430,
+    "description": "<strong>Date:</strong> Tuesday, January 26, 2027<br/> <strong>Time:</strong> 11:00am - 12:00pm<br/>  <strong>Location:</strong>  Five Corners Branch-  Multipurpose Space (Foyer), Five Corners Branch- Mildred Hunke Auditorium<br/>  <p>Come sing, play, and read with us! Every Tuesday at the Five Corners Branch.</p>",
+    "link": "https://jclibrary.libcal.com/event/18298857",
+    "date": "2027-01-26",
+    "day_of_week": "Tuesday",
+    "start_time": "11:00:00",
+    "formatted_time": "11:00 AM",
+    "end_time": "12:00:00",
+    "location": "Five Corners Branch-  Multipurpose Space (Foyer), Five Corners Branch- Mildred Hunke Auditorium",
     "audience": "Early Childhood (0-5)",
     "categories": [
-      "October"
+      "Popular Events > Children Events",
+      "Popular Events > Family Events",
+      "Popular Events > Storytime Events"
     ]
   },
   {
@@ -1819,22 +2209,19 @@
     ]
   },
   {
-    "title": "🎄✨ Holiday Magic Craft Monday: Christmas Creations for Kids! ✨🎄",
-    "calendar_source": "Communipaw Branch",
-    "calendar_id": 19967,
-    "description": "<strong>Date:</strong> Monday, December 21, 2026<br/> <strong>Time:</strong> 4:00pm - 5:00pm<br/>  <strong>Location:</strong>  Communipaw Branch<br/>  <p><meta content=\"text/html; charset=us-ascii\" http-equiv=\"Content-Type\" />\n<style type=\"text/css\">a {\n    text-decoration: none;\n    color: #464feb;\n}\ntr th, tr td {\n    border: 1px solid #e6e6e6;\n}\ntr th {\n    background-color: #f5f5f5;\n}\n</style>\n</p>\n\n<p>Join us for <strong>Craft Mondays</strong> and create a special Christmas-themed craft to celebrate the holiday season!</p>\n\n<p>🎅 <strong>Ages:</strong> 4&ndash;11<br />\n🎨 <strong>Activity:</strong> Christmas Craft<br />\n📦 <strong>Materials:</strong> All materials will be provided.</p>\n\n<p><strong>Registration is required.</strong> Online registration will open <strong>two weeks before the program date</strong>. A reminder email will be sent <strong>two days before the event</strong> so you can confirm your attendance.</p>\n\n<p>Bring your creativity and holiday spirit as we make festive crafts and celebrate the joy of the season together. We look forward to crafting with you!</p>\n\n<p><strong>Please register online to reserve your spot.</strong> 🎄❄️✨</p>",
-    "link": "https://jclibrary.libcal.com/event/17885754",
-    "date": "2026-12-21",
-    "day_of_week": "Monday",
-    "start_time": "16:00:00",
-    "formatted_time": "04:00 PM",
-    "end_time": "17:00:00",
-    "location": "Communipaw Branch",
-    "audience": "Children (6-11)",
+    "title": "Greater Bergen Head Start- 65-67 Ruby Brown Terr., Fable, Bookmobile Stop",
+    "calendar_source": "Bookmobile",
+    "calendar_id": 17432,
+    "description": "<strong>Date:</strong> Wednesday, January 27, 2027<br/> <strong>Time:</strong> 9:00am - 11:30am<br/>  <strong>Location:</strong>  <br/>  <p>The Bookmobile of the Jersey City Free Public Library is a gift from the Jersey City Free Public Library Foundation to the dedicated patrons of the city. It is a disabled-accessible, custom-designed Bookmobile with two public access computers, a DVD player for short films, and an eclectic collection of books.</p>\n\n<p>To apply for a free library card, visit the Bookmobile and bring a photo ID and proof that you live, work or attend school in Jersey City.</p>\n\n<p>In case of inclement weather or mechanical issues, JCFPL Bookmobile may be off the road or will arrive and depart the destination at stated times. For updates, information on holiday closures, locations, and more visit www.jclibrary.org/locations-a-hours/bookmobile. If the Bookmobile is not at its site, if you are interested in having the Bookmobile at your site, or, if you have any comments or concerns, please call: Mobile (201) 706-1870/ (551) 406-7445 or Office (201) 547-5666.</p>",
+    "link": "https://jclibrary.libcal.com/event/17756148",
+    "date": "2027-01-27",
+    "day_of_week": "Wednesday",
+    "start_time": "09:00:00",
+    "formatted_time": "09:00 AM",
+    "end_time": "11:30:00",
+    "audience": "Early Childhood (0-5)",
     "categories": [
-      "December > Christmas",
-      "Popular Events > Arts and Crafts Events",
-      "Popular Events > Children Events"
+      "October"
     ]
   }
 ]
